@@ -1,0 +1,28 @@
+# Keeps the casks on the newest stable releases (scripts/bump.sh), so
+# `brew upgrade` has something to upgrade to. Each move is its own commit on
+# main, made by the workflow's own token.
+name: bump
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: bump
+jobs:
+  bump:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: scripts/bump.sh
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Commit
+        run: |
+          git diff --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          msg="$(git diff --name-only | sed -E 's|Casks/(.*)\.rb|\1|' | while read -r c; do
+            echo "$c $(sed -nE 's/^  version "([^"]+)"$/\1/p' "Casks/$c.rb")"; done | paste -sd, -)"
+          git commit -am "bump: $msg"
+          git push
