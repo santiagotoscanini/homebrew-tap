@@ -1,6 +1,6 @@
 cask "daedalus-agent" do
-  version "0.45.2"
-  sha256 "d774211f1f0a750f0071408a44e4de822719ae6a51d85f2696318c069874580a"
+  version "0.46.0"
+  sha256 "c2b8534ce678c1a1360b6d6cfe1ad254ebe91e4e047b0b88e7e56678dbc292e3"
 
   url "https://github.com/daedalus-sh/daedalus/releases/download/agent-v#{version}/daedalus-agent-macos.dmg",
       verified: "github.com/daedalus-sh/daedalus/"
