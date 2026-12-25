@@ -9,7 +9,7 @@ cd "$(dirname "$0")/.."
 
 # cask  repo  tag-regex (group 1 = version)  asset
 casks=(
-  "daedalus-agent daedalus-sh/daedalus ^agent-v([0-9]+\.[0-9]+\.[0-9]+)$ daedalus-agent-macos.dmg"
+  "daedalus-agent uru-sh/daedalus ^agent-v([0-9]+\.[0-9]+\.[0-9]+)$ daedalus-agent-macos.dmg"
   "santree santree-ai/santree ^v([0-9]+\.[0-9]+\.[0-9]+)$ santree-macos.dmg"
 )
 

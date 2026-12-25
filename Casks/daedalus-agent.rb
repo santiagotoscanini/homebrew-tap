@@ -2,8 +2,8 @@ cask "daedalus-agent" do
   version "0.46.0"
   sha256 "c2b8534ce678c1a1360b6d6cfe1ad254ebe91e4e047b0b88e7e56678dbc292e3"
 
-  url "https://github.com/daedalus-sh/daedalus/releases/download/agent-v#{version}/daedalus-agent-macos.dmg",
-      verified: "github.com/daedalus-sh/daedalus/"
+  url "https://github.com/uru-sh/daedalus/releases/download/agent-v#{version}/daedalus-agent-macos.dmg",
+      verified: "github.com/uru-sh/daedalus/"
   name "Daedalus Agent"
   desc "Joins a Mac to a Daedalus home server: presence, telemetry, Claude Code remote control"
   homepage "https://daedalus.toscanini.me/"
