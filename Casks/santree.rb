@@ -1,6 +1,6 @@
 cask "santree" do
-  version "0.1.18"
-  sha256 "16e27d0af6bfd5864e9dd35b98a6f0804348827947af37c3ed1f646efdc6ee2d"
+  version "0.1.19"
+  sha256 "cba308036404bd4789e597eee52954bfcbf950e92cc30207e1ca01460f70ceaa"
 
   url "https://github.com/santree-ai/santree/releases/download/v#{version}/santree-macos.dmg",
       verified: "github.com/santree-ai/santree/"
